@@ -1,0 +1,115 @@
+.postList {
+  list-style: none;
+}
+
+.postItem {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.postItem:last-child {
+  border-bottom: none;
+}
+
+.postTitle {
+  font-size: 1.3rem;
+  margin-bottom: 0.3rem;
+}
+
+.postTitle a {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.postTitle a:hover {
+  color: var(--color-primary);
+}
+
+.postDate {
+  color: var(--color-text-secondary);
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+
+.postDescription {
+  color: var(--color-text-secondary);
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.postTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.postTag {
+  background: var(--color-tag);
+  color: var(--color-tag-text);
+  font-size: 0.75rem;
+  padding: 0.15em 0.5em;
+  border-radius: 3px;
+}
+
+.article h1 {
+  margin-bottom: 0.5rem;
+}
+
+.articleMeta {
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+  margin-bottom: 2rem;
+}
+
+.articleBody {
+  line-height: 1.8;
+}
+
+.articleBody h2 {
+  margin-top: 2rem;
+}
+
+.articleBody h3 {
+  margin-top: 1.5rem;
+}
+
+.articleBody ul,
+.articleBody ol {
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+}
+
+.articleBody li {
+  margin-bottom: 0.3rem;
+}
+
+.articleBody table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  font-size: 0.95em;
+}
+
+.articleBody th,
+.articleBody td {
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--color-border);
+  text-align: left;
+}
+
+.articleBody th {
+  background: var(--color-code-bg);
+  font-weight: 600;
+}
+
+.articleBody tr:nth-child(even) td {
+  background: color-mix(in srgb, var(--color-code-bg) 40%, transparent);
+}
+
+.articleNav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-border);
+}
